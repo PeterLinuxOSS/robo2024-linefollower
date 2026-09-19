@@ -1,0 +1,3 @@
+zlepšienie: vyviest vystupy pre dialši led strip
+nvm či tam netreba dať senzor či je na to kopci alb nie  vyvišnina
+pridať tlačitko na pcb start stop...

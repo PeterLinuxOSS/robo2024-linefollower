@@ -1,0 +1,42 @@
+# deps / build
+node_modules/
+.pio/
+.pioenvs/
+.piolibdeps/
+build/
+dist/
+managed_components/
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+Lib/
+Scripts/
+site-packages/
+*.egg-info/
+# editor / os
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+# logs
+*.log
+# build artefakty / binarky
+*.exe
+*.dll
+*.bin
+*.zip
+*.rar
+*.7z
+output/
+# velke media
+*.mp4
+*.mov
+*.avi
+*.psd
+# datove dumpy
+imap.txt
+imap.json
+*.dump
