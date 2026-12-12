@@ -3,6 +3,7 @@
 Line-following robots built by the **SPŠ techniky a dizajnu Poprad** team for **ROBO 2024** in Plzeň (Pilsen Region, March 2024).
 Arduino on ESP32, PID control and QTR reflectance sensors, plus the custom PCB designed in EasyEDA.
 
+PCB on OSHWLab: [linefollower-robo2024](https://oshwlab.com/rigopeter11/linefollower)  
 Successor: [linefollower-ROBO2025](https://github.com/PeterLinuxOSS/linefollower-ROBO2025)
 
 ![Robot #11 at ROBO 2024](docs/img/robot-11-front.jpg)
