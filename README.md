@@ -3,8 +3,6 @@
 Line-follower roboty 2024 — Arduino, PID regulácia, QTR senzory.
 Tím SPŠ Poprad. Nástupca: [linefollower-ROBO2025](https://github.com/PeterLinuxOSS/linefollower-ROBO2025).
 
-> Súkromný archív pre osobné použitie.
-
 ![DPS 3D](docs/img/pcb-3d.png)
 
 | Vrch (z Gerberov) | Spodok (z Gerberov) |
